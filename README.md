@@ -1,3 +1,5 @@
+
+
 # SharpAppLocker
 
 C# port of the Get-AppLockerPolicy PowerShell cmdlet with extended features.  Includes the ability to filter and search for a specific type of rules and actions.
@@ -34,7 +36,7 @@ Usage:
 
       --ldap=VALUE         The ldap filter to query the domain policy from
 
-      --rules=VALUE        Comma seperated list of ruleTypes to filter "FileHashRule, FilePathRule, FilePublisherRule,  All" default: All
+      --rules=VALUE        Comma seperated list of ruleTypes to filter "FileHashRule,FilePathRule,FilePublisherRule,All" default: All
 
       --outfile=VALUE      Filepath to write found rules to disk in JSON format
 
